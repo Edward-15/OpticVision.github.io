@@ -9,7 +9,7 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
     return next(req);
   }
 
-  const backendUrl = 'http://localhost:8080/';
+  const backendUrl = 'https://trabajo-back.onrender.com/';
   if (!req.url.startsWith(backendUrl)) {
     return next(req);
   }
