@@ -1,4 +1,4 @@
 export const environment = {
-    producttion: false,
+    production: true,
     base: 'https://trabajo-back.onrender.com',
 };
