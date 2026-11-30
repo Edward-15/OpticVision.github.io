@@ -1,4 +1,4 @@
 export const environment = {
     producttion: false,
-    base: 'http://localhost:8080',
+    base: 'https://trabajo-back.onrender.com',
 };
